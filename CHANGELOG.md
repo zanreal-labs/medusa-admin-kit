@@ -12,7 +12,10 @@ breaking for every plugin that registers a column, so they are called out as suc
 
 ## [Unreleased]
 
-Nothing yet.
+### Changed
+
+- Built and tested against Medusa 2.25.4 (was 2.23.0); the peer dependencies pin 2.25.4, so
+  install it alongside that Medusa version.
 
 ## [0.5.0] - 2026-11-22
 
