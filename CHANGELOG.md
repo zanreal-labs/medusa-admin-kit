@@ -12,10 +12,16 @@ breaking for every plugin that registers a column, so they are called out as suc
 
 ## [Unreleased]
 
+Nothing yet.
+
+## [0.6.0] - 2027-01-02
+
 ### Changed
 
-- Built and tested against Medusa 2.25.4 (was 2.23.0); the peer dependencies pin 2.25.4, so
-  install it alongside that Medusa version.
+- Built and tested against Medusa 2.25.9 (was 2.23.0 in 0.5.0); the peer
+  dependencies pin 2.25.9, so install it alongside that Medusa version and stay on 0.5.0 with
+  Medusa 2.23.0.
+- The package author is ZanReal.
 
 ## [0.5.0] - 2026-11-22
 
@@ -108,7 +114,8 @@ First public release. MIT, published from CI with npm provenance.
 - `prepare` script, so a git-installed build works.
 - Admin UI in English and Polish, with the sidebar label resolved through i18n.
 
-[Unreleased]: https://github.com/zanreal-labs/medusa-admin-kit/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/zanreal-labs/medusa-admin-kit/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/zanreal-labs/medusa-admin-kit/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/zanreal-labs/medusa-admin-kit/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/zanreal-labs/medusa-admin-kit/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/zanreal-labs/medusa-admin-kit/compare/v0.3.0...v0.3.1
